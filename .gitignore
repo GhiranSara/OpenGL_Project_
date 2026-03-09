@@ -1,0 +1,13 @@
+# Executabile
+*.exe
+*.out
+*.app
+
+# Foldere de build
+cmake-build-debug/
+bin/
+obj/
+.vscode/
+.idea/
+*.o
+*.obj
