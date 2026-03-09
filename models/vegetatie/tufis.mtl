@@ -1,0 +1,27 @@
+# Blender MTL File: 'proiect_backup.blend'
+# Material Count: 2
+
+newmtl buxus_leaf_front
+Ns 10.000002
+Ka 1.000000 1.000000 1.000000
+Kd 0.498000 0.498000 0.498000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Bump buxus_leaf_NORM.png
+map_Kd buxus_leaf.png
+map_d buxus_leaf_alpha.png
+
+newmtl buxus_stem
+Ns 10.000002
+Ka 1.000000 1.000000 1.000000
+Kd 0.105900 0.313700 0.023500
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Bump buxus_leaf_fast_nmap.jpg
+map_Kd buxus_leaf_fast_color.jpg
